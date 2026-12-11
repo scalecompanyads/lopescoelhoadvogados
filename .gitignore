@@ -1,0 +1,8 @@
+# Material bruto do cliente (não publicar)
+material/
+*.zip
+
+.DS_Store
+Thumbs.db
+desktop.ini
+.playwright-mcp/
