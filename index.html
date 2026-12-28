@@ -11,10 +11,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="UTF-8">
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Divórcio sem acordo? | Lopes Coelho Advogados</title>
-<meta name="description" content="Divórcio sem acordo? Conte o que está acontecendo e entenda, com calma e clareza, os caminhos para resolver a separação, proteger o que é seu e cuidar dos seus filhos.">
+<title>Divórcio litigioso em Maceió | Lopes Coelho Advogados</title>
+<meta name="description" content="Divórcio litigioso em Maceió e região. Conte o que está acontecendo e entenda, com calma e clareza, os caminhos para resolver a separação, proteger o que é seu e cuidar dos seus filhos.">
 <meta name="theme-color" content="#15120E">
-<meta property="og:title" content="Divórcio sem acordo? Proteja seus bens e seus filhos com orientação especializada.">
+<meta property="og:title" content="Divórcio litigioso em Maceió e região: orientação sobre bens, guarda e pensão.">
 <meta property="og:description" content="Conte o que está acontecendo e entenda, com calma e clareza, os caminhos para resolver a separação, proteger o que é seu e cuidar dos seus filhos.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -274,6 +274,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* Flutuante */
   .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px -6px rgba(0,0,0,.35);transition:transform .2s}
   .wa-float:hover{transform:scale(1.06)}
+  /* Triagem antes do WhatsApp */
+  .tri{border:0;border-radius:var(--r);padding:28px 24px 24px;width:min(440px,calc(100% - 32px));margin:auto;color:var(--ink);background:#fff;box-shadow:0 30px 80px -20px rgba(21,18,14,.55)}
+  .tri::backdrop{background:rgba(21,18,14,.62)}
+  .tri h2{font-size:26px;line-height:1.15;padding-right:40px}
+  .tri p{margin-top:8px;font-size:15px;color:var(--ink-2)}
+  .tri-ops{display:grid;gap:10px;margin-top:20px}
+  .tri-ops a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:12px 18px;border-radius:14px;background:var(--brand-soft);font-size:16px;font-weight:500}
+  .tri-ops a svg{width:18px;height:18px;flex:none;color:var(--brand-ink)}
+  .tri-ops a:hover{background:var(--brand-light)}
+  .tri-ops a.outro{background:none;box-shadow:inset 0 0 0 1px var(--line);font-weight:400}
+  .tri-ops a:focus-visible,.tri-x:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+  .tri-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border:0;border-radius:50%;background:var(--card);font-size:22px;line-height:1;color:var(--ink);cursor:pointer}
   .wa-float svg{width:30px;height:30px}
 
   .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
@@ -383,9 +395,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </nav>
 
     <header class="hero">
-      <span class="seal"><span class="seal-ic"><svg aria-hidden="true"><use href="#i-chat"/></svg></span>Orientação em divórcio</span>
-      <h1>Divórcio sem acordo? Proteja seus bens e seus filhos com <mark>orientação especializada.</mark></h1>
-      <p>Conte o que está acontecendo e entenda, com calma e clareza, <strong>os caminhos para resolver a separação</strong>, proteger o que é seu e cuidar dos seus filhos.</p>
+      <span class="seal"><span class="seal-ic"><svg aria-hidden="true"><use href="#i-chat"/></svg></span>Divórcio sem acordo</span>
+      <h1>Divórcio litigioso em <mark>Maceió e região.</mark></h1>
+      <p>Quando não há acordo sobre bens, guarda ou pensão, entenda com clareza <strong>os caminhos jurídicos para o seu caso</strong>. Atendimento particular, online ou presencial.</p>
       <div class="hero-ctas">
         <a class="btn btn-glass" href="#como-funciona">Como funciona</a>
         <a class="btn btn-white js-wa" href="https://wa.me/5582987661762" data-cta="hero">Quero orientação <span class="dot"><svg aria-hidden="true"><use href="#i-wa"/></svg></span></a>
@@ -490,7 +502,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="carousel" data-carousel>
         <button class="cc-btn prev" type="button" data-dir="-1" aria-label="Anterior" hidden><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg></button>
         <ul class="cc-track" tabindex="0" aria-label="Como ajudamos no divórcio">
-        <li class="cc">
+        <li class="cc" id="bens">
           <figure class="cc-media">
             <img src="assets/cards/partilha.jpg" alt="Casal segurando as chaves de um imóvel" width="960" height="792" loading="lazy">
             <span class="cc-tag">Bens</span>
@@ -502,7 +514,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="cc-cta js-wa" href="https://wa.me/5582987661762" data-cta="card-partilha">Quero orientação <span class="dot"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
           </div>
         </li>
-        <li class="cc">
+        <li class="cc" id="guarda">
           <figure class="cc-media">
             <img src="assets/cards/guarda.jpg" alt="Pai abraçando a filha no sofá de casa" width="960" height="792" loading="lazy">
             <span class="cc-tag">Filhos</span>
@@ -538,7 +550,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="cc-cta js-wa" href="https://wa.me/5582987661762" data-cta="card-pensao">Quero orientação <span class="dot"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
           </div>
         </li>
-        <li class="cc">
+        <li class="cc" id="sem-acordo">
           <figure class="cc-media">
             <img src="assets/cards/sem-acordo.jpg" alt="Casal sentado de costas um para o outro após uma discussão" width="960" height="792" loading="lazy">
             <span class="cc-tag">Sem acordo</span>
@@ -665,7 +677,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img class="name" src="assets/nome-dourado.png" alt="Lopes Coelho Advogados" width="640" height="350">
     </span>
     <!-- PENDÊNCIA OBRIGATÓRIA ANTES DE PUBLICAR (Provimento 205/2021 e Código de Ética da OAB): nome do advogado responsável ou da sociedade e número de inscrição na OAB/AL. Também: CNPJ, endereço do escritório e link de Política de Privacidade (LGPD). -->
-    <span>© <span id="ano">2026</span> Lopes Coelho Advogados · Online ou presencial</span>
+    <span>© <span id="ano">2026</span> Lopes Coelho Advogados · Maceió e região · Atendimento particular, online ou presencial</span>
   </div>
 </footer>
 
@@ -673,19 +685,57 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <svg aria-hidden="true"><use href="#i-wa"/></svg>
 </a>
 
+<dialog class="tri" id="triagem" aria-labelledby="tri-t">
+  <button class="tri-x" type="button" aria-label="Fechar">×</button>
+  <h2 id="tri-t">Sobre o que você precisa de orientação?</h2>
+  <p>Escolha o assunto para abrir o WhatsApp. O atendimento é particular.</p>
+  <div class="tri-ops">
+    <a href="https://wa.me/5582987661762" data-assunto="divorcio">Divórcio sem acordo<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="https://wa.me/5582987661762" data-assunto="partilha">Partilha de bens<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="https://wa.me/5582987661762" data-assunto="guarda-pensao">Guarda ou pensão<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="https://wa.me/5582987661762" data-assunto="outro" class="outro">Outro assunto<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</dialog>
+
 <script>
   // Link único do WhatsApp (briefing). Alterar só aqui.
-  var WA_URL = 'https://wa.me/5582987661762?text=' + encodeURIComponent('Olá, vim pelo site e quero orientação sobre divórcio.');
+  var WA = 'https://wa.me/5582987661762?text=';
+  var CASO = ' Tenho bens a dividir: __. Filhos menores: __.';
+  var MSG = {
+    'divorcio': 'Olá, vim pelo site. Quero orientação sobre divórcio sem acordo.' + CASO,
+    'partilha': 'Olá, vim pelo site. Quero orientação sobre partilha de bens no divórcio.' + CASO,
+    'guarda-pensao': 'Olá, vim pelo site. Quero orientação sobre guarda ou pensão. Idade dos filhos: __.',
+    'outro': 'Olá, vim pelo site. Meu assunto é: '
+  };
+  var tri = document.getElementById('triagem'), origem = '';
 
+  // Os botões abrem a triagem; a conversão só conta quando a pessoa escolhe um assunto de família.
   document.querySelectorAll('.js-wa').forEach(function (a) {
-    a.href = WA_URL;
+    a.href = WA + encodeURIComponent(MSG.divorcio);
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.addEventListener('click', function (e) {
+      origem = a.dataset.cta;
+      window.dataLayer = window.dataLayer || [];
+      if (!tri.showModal) { window.dataLayer.push({ event: 'clique_whatsapp', cta_posicao: origem }); return; }
+      e.preventDefault();
+      window.dataLayer.push({ event: 'abriu_triagem', cta_posicao: origem });
+      tri.showModal();
+    });
+  });
+  tri.querySelectorAll('[data-assunto]').forEach(function (a) {
+    var assunto = a.dataset.assunto;
+    a.href = WA + encodeURIComponent(MSG[assunto]);
     a.target = '_blank';
     a.rel = 'noopener';
     a.addEventListener('click', function () {
       window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'clique_whatsapp', cta_posicao: a.dataset.cta });
+      window.dataLayer.push({ event: assunto === 'outro' ? 'whatsapp_outro_assunto' : 'clique_whatsapp', cta_posicao: origem, assunto: assunto });
+      tri.close();
     });
   });
+  tri.querySelector('.tri-x').addEventListener('click', function () { tri.close(); });
+  tri.addEventListener('click', function (e) { if (e.target === tri) tri.close(); });
 
   document.getElementById('ano').textContent = new Date().getFullYear();
 
@@ -785,6 +835,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     addEventListener('resize', update);
     update();
   });
+
+  // Sitelinks do anúncio (#bens, #guarda, #sem-acordo): vai direto ao card certo do carrossel.
+  function irAoCard() {
+    var c = document.querySelector('.cc[id="' + location.hash.slice(1).replace(/[^a-z-]/g, '') + '"]');
+    if (!c) return;
+    var tr = c.parentNode;
+    scrollTo({ top: c.getBoundingClientRect().top + scrollY - 90, behavior: 'instant' });
+    tr.scrollTo({ left: c.offsetLeft - tr.firstElementChild.offsetLeft, behavior: 'instant' });
+  }
+  addEventListener('load', function () { setTimeout(irAoCard, 60); });
+  addEventListener('hashchange', irAoCard);
 </script>
 </body>
 </html>
